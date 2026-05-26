@@ -1,0 +1,31 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Python packaging / test artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# MATLAB temporary files
+*.asv
+*.m~
+
+# C build outputs
+*.exe
+*.obj
+*.o
+*.dll
+*.lib
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
